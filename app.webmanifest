@@ -1,0 +1,1 @@
+{"name": "Game board", "short_name": "Game board", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#17131c", "theme_color": "#17131c", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
